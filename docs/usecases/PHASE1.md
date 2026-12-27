@@ -6,6 +6,9 @@
 |---|---
 | Authentication | I want to log in using Google
 | Log out | I want to log out of my account
+| Create Display Name | I want to create a display name
+| Edit Display Name | I want to edit my display name
+| View Profile Screen | I want to view my profile Screen
 | Create Expense | I want to manually record an expense
 | View Expense | I want to view expense details
 | Edit Expense | I want to correct an expense
