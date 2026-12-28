@@ -15,7 +15,7 @@ class Base(DeclarativeBase):
         "pk": "pk_%(table_name)s",
     })
 
-async def get_db():
+def get_db():
     db = SessionLocal()
     try:
         yield db

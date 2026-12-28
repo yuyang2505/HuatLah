@@ -2,8 +2,12 @@ from fastapi import FastAPI, Depends
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 from app.database import get_db
+from starlette.middleware.sessions import SessionMiddleware
+from app.config import settings
 
 app = FastAPI()
+#Stores login session data in a cookie, signed with secret key to prevent tampering
+app.add_middleware(SessionMiddleware, secret_key=settings.SECRET_KEY)
 
 @app.get("/")
 async def read_root():
